@@ -2,7 +2,7 @@
 <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
-# osTicket Support Ticket Lifecycle Tutorial
+# osTicket Support Ticket Lifecycle
 
 ## Scenario-Based Tutorial: Online Banking System Outage
 
