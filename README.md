@@ -109,22 +109,12 @@ Assigning the ticket to a team ensures that **multiple agents across departments
 
 ---
 
-## 4️⃣ Ticket Escalation to SysAdmins
+## 5️⃣ Sign in as `Jane` and Investigation and find the Resolution
 
-### Reason for Escalation
+  * As Jane add a Comment to ticket that she is looking in to it.
+     > I am looking into the logs on the authentication server, to see why it stoped working
 
-* Issue impacts a critical business service
-* Requires server and authentication system access
-
-### Escalation Steps
-
-1. Ticket is transferred to the **SysAdmins Department**
-2. Ticket is reassigned to **Jane (SysAdmin Agent)**
-3. Ticket remains under **Sev-A SLA**
-
----
-
-## 5️⃣ Investigation and Resolution
+<img width="1969" height="282" alt="image" src="https://github.com/user-attachments/assets/7b07cd7c-ab09-4387-bb1a-f99b01a7dd52" />
 
 ### SysAdmin Actions
 
@@ -132,6 +122,7 @@ Assigning the ticket to a team ensures that **multiple agents across departments
 2. Discovers the authentication service is stopped
 3. Restarts the service and verifies connectivity
 4. Confirms users can now log in successfully
+
 
 ### Ticket Update
 
@@ -148,6 +139,8 @@ Assigning the ticket to a team ensures that **multiple agents across departments
 1. Jane marks the ticket as **Resolved**
 2. Resolution notes are added to the ticket history
 3. User is notified automatically via email
+
+<img width="2145" height="1337" alt="image" src="https://github.com/user-attachments/assets/5fa4d434-3d3c-4382-8695-9b863dbcb8c4" />
 
 ---
 
@@ -168,39 +161,14 @@ Assigning the ticket to a team ensures that **multiple agents across departments
 
 ## 📊 Ticket Lifecycle Summary
 
-| Stage       | Description                 |
-| ----------- | --------------------------- |
-| Open        | Ticket submitted by user    |
-| Assigned    | Ticket assigned to Support  |
-| Escalated   | Transferred to SysAdmins    |
-| In Progress | Issue actively investigated |
-| Resolved    | Service restored            |
-| Closed      | Ticket lifecycle complete   |
+| Stage       | Description                      |
+| ----------- | ---------------------------      |
+| Open        | Ticket submitted by user         |
+| Assigned    | Ticket assigned to Support       |
+| Escalated   | Transferred to Online Banking    |
+| In Progress | Issue actively investigated      |
+| Resolved    | Service restored                 |
+| Closed      | Ticket lifecycle complete        |
+
 
 ---
-
-## 🎯 Learning Objectives
-
-By completing this tutorial, you will understand:
-
-* How real-world outages are handled in osTicket
-* How Help Topics and SLAs affect ticket priority
-* When and why to escalate tickets
-* How documentation and communication are maintained
-
----
-
-## 🧪 Suggested Lab Activity
-
-1. Create a test user
-2. Submit an Online Banking outage ticket
-3. Assign and escalate the ticket
-4. Add internal notes and public responses
-5. Resolve and close the ticket
-
-This exercise simulates a **real enterprise help desk workflow**.
-
----
-
-**System:** osTicket Help Desk
-**Tutorial Type:** Scenario-Based Ticket Lifecycle
